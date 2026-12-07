@@ -1012,7 +1012,7 @@ See `tests/README.md` for what each one covers, and for what they do not:
 a real microphone, a real NAT and a real phone in the hand still want a human.
 
 ---
-
 ## Licence
 
-Yours to do as you like with. three.js is MIT; the Firebase SDK is Apache 2.0.
+Released under the [MIT License](LICENSE) © 2026 C.J. Ouseph.
+three.js is MIT; the Firebase SDK is Apache 2.0; MathJax is Apache 2.0.
